@@ -54,11 +54,16 @@ Figure 4. SQLQueryStress parameter substitution screen with mapping
 After clicking OK, the load test can be run, and for each iteration a new value will be substituted in for the `@EmployeeID` parameter. If the tool runs out of values, it will loop around and reuse previous values the set, until it has completed the requested number of iterations.
 
 From the File menu on the main screen, you can enter the Options dialog, shown in Figure 5. These options allow you to control some of the parameters for the test, in order to simulate various settings.
-Changing the Connection Timeout option makes the tool wait longer before reporting an exception if the target server does not respond. 
-Connection Pooling can be disabled to show the affect of creating and destroying a new connection on each test iteration. 
-Modification of the Command Timeout option will make the tool report an exception if the query does not complete in time. 
-Changing the Collect I/O Statistics and Collect Time Statistics options will make the tool not collect the server time (CPU and Actual) and Reads statistics. This will make the run somewhat lighter-weight from a resource utilization point of view. 
-Finally, the Force Client Retrieval of Data option forces the tool to loop over all data returned by the query, thereby ensuring that it is sent over the network by SQL Server. By not setting this option, there is a chance—especially with larger queries—that the majority of the data may stay buffered in SQL Server, thereby not creating a realistic amount of network stress.
+
+Changing the **Connection Timeout** option makes the tool wait longer before reporting an exception if the target server does not respond. 
+
+**Connection Pooling** can be disabled to show the affect of creating and destroying a new connection on each test iteration. 
+
+Modification of the **Command Timeout** option will make the tool report an exception if the query does not complete in time. 
+
+Changing the **Collect I/O Statistics** and **Collect Time Statistics** options will make the tool not collect the server time (CPU and Actual) and Reads statistics. This will make the run somewhat lighter-weight from a resource utilization point of view. 
+
+Finally, the **Force Client Retrieval of Data** option forces the tool to loop over all data returned by the query, thereby ensuring that it is sent over the network by SQL Server. By not setting this option, there is a chance—especially with larger queries—that the majority of the data may stay buffered in SQL Server, thereby not creating a realistic amount of network stress.
 
 [[https://github.com/ErikEJ/SqlQueryStress/blob/master/images/figure5.png|alt="Figure 5. SQLQueryStress test options configuration"]]
 
