@@ -2,9 +2,19 @@
 
 [Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
 
+## Features
 
-* [FEATURE] Added "Delay between queries" option, including saving this to settings
-* [BUG] Update Help/About with current links
-* [FEATURE] New query editor with syntax coloring
-* Initial port of source code to Github
+* Added ability to run unattended from the command line
+* Set ApplicationName in connection string to "SqlQueryStress"
+* Added "Delay between queries" option, including saving this to settings
+* New query editor with syntax coloring
+* Improved usability (keyboard navigation etc.)
+
+## Bug fixes
+
+* Update Help/About with current links
+* Force SQL messages to be in English
+* Cancel was not cancelling long running queries
+* I/O read was wrong when temp tables was used
+* ArgumentOutOfRangeException was thrown from ProgressBar value setter
 
