@@ -1,4 +1,4 @@
-# Current Release 
+# Current Release (version 0.9.7.53, July 30, 2017)
 
 [Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
 
