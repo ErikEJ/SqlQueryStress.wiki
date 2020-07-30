@@ -1,4 +1,4 @@
-# Version 0.9.7.78, July 30, 2020)
+# Version 0.9.7.78, July 30, 2020
 
 [Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
 
@@ -17,7 +17,7 @@
 * Prevent crashes - https://github.com/MisterZeus
 * Minor bugs fixes
 
-# Version 0.9.7.53, July 30, 2017)
+# Version 0.9.7.53, July 30, 2017
 
 [Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
 
