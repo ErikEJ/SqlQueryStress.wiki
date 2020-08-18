@@ -1,10 +1,10 @@
+[Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
+
 # 0.9.7.81, August 18, 2020
 
 * Update to .NET Core 3.1
 
 # 0.9.7.78, July 30, 2020
-
-[Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
 
 ## Features
 
