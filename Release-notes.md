@@ -23,8 +23,6 @@
 
 # 0.9.7.53, July 30, 2017
 
-[Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
-
 ## Features
 
 * Added ability to run unattended from the command line
