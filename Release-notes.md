@@ -1,5 +1,12 @@
 [Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
 
+# 0.9.7.xx, September 5, 2022
+
+* Improved threading and other API updates for .NET Core
+* Numerous code analysis fixes
+* UX improvements
+* Performance improvements (avoid calling GC.Collect)
+
 # 0.9.7.81, August 18, 2020
 
 * Update to .NET Core 3.1
