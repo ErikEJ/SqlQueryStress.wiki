@@ -2,6 +2,8 @@
 
 # 0.9.7.xx, September 5, 2022
 
+* Update M.D.S. to 3.x
+* Update to .NET 6
 * Improved threading and other API updates for .NET Core
 * Numerous code analysis fixes
 * UX improvements
