@@ -1,9 +1,10 @@
 [Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
 
-# 0.9.7.xx, September 5, 2022
+# 0.9.7.xx, Februrary 24, 2023
 
-* Update M.D.S. to 3.x
+* Update M.D.S. to 3.1.2
 * Update to .NET 6
+* Enable Azure MFA auth
 * Improved threading and other API updates for .NET Core
 * Numerous code analysis fixes
 * UX improvements
