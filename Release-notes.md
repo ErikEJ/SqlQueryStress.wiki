@@ -13,6 +13,7 @@
 * Update to .NET 6
 * Enable Azure MFA auth
 * Improved threading and other API updates for .NET Core
+* Allow 1000 threads
 * Numerous code analysis fixes
 * UX improvements
 * Performance improvements (avoid calling GC.Collect)
