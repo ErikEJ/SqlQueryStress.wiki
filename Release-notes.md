@@ -1,6 +1,13 @@
-[Latest build](https://ci.appveyor.com/api/projects/ErikEJ/SqlQueryStress/artifacts/SqlQueryStress.zip?branch=master)  
+[Latest release](https://github.com/ErikEJ/SqlQueryStress/releases)  
 
-# 0.9.7.xx, Februrary 24, 2023
+# 0.9.7.158, May 19, 2024
+
+* Update M.D.S. to 5.1.5
+* Remove calls to Thread.Sleep(0)
+* Allow custom connection string parameters
+* Add CHECKPOINT before DBCC DROPCLEANBUFFERS
+
+# 0.9.7.xx, February 24, 2023
 
 * Update M.D.S. to 3.1.2
 * Update to .NET 6
