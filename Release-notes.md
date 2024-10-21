@@ -1,5 +1,7 @@
 [Latest release](https://github.com/ErikEJ/SqlQueryStress/releases)  
 
+See the recent release notes here: https://github.com/ErikEJ/SqlQueryStress/releases
+
 # 0.9.7.158, May 19, 2024
 
 * Update M.D.S. to 5.1.5
