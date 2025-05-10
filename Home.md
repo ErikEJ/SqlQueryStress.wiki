@@ -61,7 +61,7 @@ Changing the **Connection Timeout** option makes the tool wait longer before rep
 
 Modification of the **Command Timeout** option will make the tool report an exception if the query does not complete in time. 
 
-Changing the **Collect I/O Statistics** and **Collect Time Statistics** options will make the tool not collect the server time (CPU and Actual) and Reads statistics. This will make the run somewhat lighter-weight from a resource utilization point of view. 
+Changing the **Collect I/O Statistics** (`SET STATISTICS IO ON`) and **Collect Time Statistics** (`SET STATISTICS TIME ON`) options will make the tool not collect the server time (CPU and Actual) and Reads statistics. This will make the run somewhat lighter-weight from a resource utilization point of view. 
 
 Finally, the **Force Client Retrieval of Data** option forces the tool to loop over all data returned by the query, thereby ensuring that it is sent over the network by SQL Server. By not setting this option, there is a chance—especially with larger queries—that the majority of the data may stay buffered in SQL Server, thereby not creating a realistic amount of network stress.
 
